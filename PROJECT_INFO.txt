@@ -1,0 +1,15 @@
+EXPERIMENT 5 — NEURAL NETWORK LAYERS IN CUDA
+=============================================
+
+Contents:
+- README.md: project documentation and embedded graphs/screenshots
+- src/neural_network.cu: CUDA C++ implementation reconstructed from notebook source cells
+- notebooks/exp5_neural_network.ipynb: original notebook with saved outputs
+- screenshots/: nine user-captured VS Code notebook screenshots
+- graphs/: six graphs generated from the three saved benchmark runs
+- results/: source benchmark CSV and JSON summary
+- run.sh: Linux/WSL build-and-run helper
+
+The benchmark results were taken from the saved outputs of notebook cells
+43, 44, and 45 (zero-based cell indexes). Each program execution times
+20 repetitions.
